@@ -3,7 +3,7 @@
    Número de WhatsApp: código de país + número, SOLO dígitos
    (sin +, espacios ni guiones). Ejemplo EE. UU.: "13051234567"
    ============================================================ */
-const WHATSAPP_NUMERO = "";
+const WHATSAPP_NUMERO = "5355854359";
 
 /* Fotos de referencia de Unsplash (se cargan desde internet).
    Para usar una foto propia: { src: "imagenes/mi-foto.jpg", titulo: "..." } */

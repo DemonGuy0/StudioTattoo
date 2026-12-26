@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías | Nightmare Tattoo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="pagina-categorias">
+    <!-- Iconos SVG (reemplazan a la fuente de iconos que no venía en el zip) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></symbol>
+        <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></symbol>
+    </svg>
+
+    
+    <!-- ===== CABECERA ===== -->
+    <header id="cabecera_principal">
+        <div id="titulo-cabecera">
+            <a href="index.html" class="logo">
+                <svg class="ico"><use href="#i-pen"/></svg>
+                <h3>Nightmare<b class="decoracion">Tattoo</b></h3>
+            </a>
+        </div>
+        <button id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+            <svg class="ico"><use href="#i-menu"/></svg>
+        </button>
+        <div id="panel-menu">
+            <nav id="navegacion">
+                <a href="index.html#home">Inicio</a>
+                <a href="categorias.html" class="activo">Categorías</a>
+                <a href="index.html#acerca">Acerca de</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <div id="interacion">
+                <input type="search" id="buscador" placeholder="Buscar estilo" aria-label="Buscar estilo">
+            </div>
+        </div>
+    </header>
+
+    
+    <main id="cat-pagina">
+        <section id="cat-hero">
+            <a href="index.html" class="volver">&larr; Volver al inicio</a>
+            <h1>Categorías</h1>
+            <p class="sub">Elige un estilo y mira trabajos relacionados. Toca una foto para verla en grande.</p>
+        </section>
+
+        <section id="cat-layout">
+            <nav id="cat-tabs" role="tablist" aria-label="Categorías de tatuajes"></nav>
+            <div id="cat-panel" role="tabpanel">
+                <div id="cat-info">
+                    <h2 id="cat-titulo"></h2>
+                    <p id="cat-desc"></p>
+                    <span id="cat-contador"></span>
+                </div>
+                <div id="cat-galeria"></div>
+                <p id="cat-vacio" hidden>No encontramos ese estilo. Prueba con otro nombre.</p>
+                <div id="cat-cta">
+                    <p>¿Te gustó este estilo?</p>
+                    <a href="index.html#contacto" class="btn btn-negro">Reservar cita</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightbox" hidden aria-modal="true" role="dialog">
+        <button class="lb-cerrar" aria-label="Cerrar"><svg class="ico"><use href="#i-close"/></svg></button>
+        <button class="lb-nav lb-prev" aria-label="Anterior">&#8249;</button>
+        <figure>
+            <img id="lb-img" alt="">
+            <figcaption id="lb-cap"></figcaption>
+        </figure>
+        <button class="lb-nav lb-next" aria-label="Siguiente">&#8250;</button>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="pie">
+        <div id="pie-grid">
+            <div class="pie-col">
+                <div class="logo claro"><svg class="ico"><use href="#i-pen"/></svg><h3>Nightmare<b>Tattoo</b></h3></div>
+                <p>Estudio de tatuajes especializado en diseños personalizados. Cada pieza se trabaja con calma, técnica y cuidado.</p>
+            </div>
+            <div class="pie-col">
+                <h4>Navegación</h4>
+                <a href="index.html#home">Inicio</a>
+                <a href="index.html#categoria-section-box">Categorías</a>
+                <a href="index.html#acerca">Acerca de</a>
+                <a href="index.html#contacto">Contacto</a>
+            </div>
+            <div class="pie-col">
+                <h4>Nuestro trabajo</h4>
+                <a href="categorias.html#realista">Realista</a>
+                <a href="categorias.html#minimalista">Minimalista</a>
+                <a href="categorias.html#tribales">Tribales</a>
+                <a href="categorias.html#blackwork">Blackwork</a>
+            </div>
+            <div class="pie-col">
+                <h4>Información</h4>
+                <span>Calle Principal #123, Ciudad</span>
+                <span>Lun a Sáb · 10:00 – 19:00</span>
+                <span>Solo mayores de 18 años</span>
+                <span>Cita previa recomendada</span>
+                <div class="redes">
+                    <a href="#" aria-label="Instagram"><svg class="ico"><use href="#i-insta"/></svg></a>
+                    <a href="#" aria-label="Teléfono"><svg class="ico"><use href="#i-phone"/></svg></a>
+                    <a href="#" aria-label="Correo"><svg class="ico"><use href="#i-mail"/></svg></a>
+                </div>
+            </div>
+        </div>
+        <div id="pie-final">© 2026 Nightmare Tattoo. Todos los derechos reservados.</div>
+    </footer>
+
+    
+    <a id="wa-flotante" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" hidden>WhatsApp</a>
+
+    <script src="datos.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
